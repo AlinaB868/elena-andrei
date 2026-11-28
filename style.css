@@ -4560,7 +4560,7 @@ body:has(.editorial-services) .editorial-services-intro h1 { text-wrap: balance;
 .privacy-editorial-page .privacy-editorial-intro{margin:0 0 18px;padding:0 0 24px;background:none;border:0;border-bottom:1px solid #e4d7e0;border-radius:0}
 .privacy-editorial-page .privacy-editorial-intro p{font-size:1rem;line-height:1.7;color:#62576a}
 .privacy-editorial-page .privacy-editorial-section{display:grid;grid-template-columns:65px minmax(0,1fr);column-gap:20px;margin:0;padding:26px 0 24px;border-bottom:1px solid #e4d7e0}
-.privacy-editorial-page .privacy-editorial-section>.eyebrow{grid-column:1;grid-row:1 / span 20;align-self:start;font-family:Georgia,serif;font-size:1.5rem;letter-spacing:.02em;color:#9c7c9e;margin:1px 0 0}
+.privacy-editorial-page .privacy-editorial-section>.eyebrow{grid-column:1;grid-row:1 / span 20;align-self:start;font-family:Georgia,serif;font-size:1.5rem;letter-spacing:.02em;color:#856587;margin:1px 0 0}
 .privacy-editorial-page .privacy-editorial-section>h2,.privacy-editorial-page .privacy-editorial-section>p,.privacy-editorial-page .privacy-editorial-section>ul{grid-column:2}
 .privacy-editorial-page .privacy-editorial-section h2{font-family:Georgia,serif;font-size:clamp(1.35rem,2vw,1.7rem);font-weight:500;letter-spacing:-.02em;line-height:1.3;color:#30283e;margin:0 0 12px}
 .privacy-editorial-page .privacy-editorial-section p{font-size:.98rem;line-height:1.7;margin:0 0 12px;color:#51465a}
