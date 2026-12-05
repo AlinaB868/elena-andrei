@@ -4815,3 +4815,21 @@ body:has(.editorial-services) .editorial-services-intro h1 { text-wrap: balance;
 .formation-document-links{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px;max-width:100%}
 .formation-document-links a{color:#55456d;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;line-height:1.6}
 .formation-document-links a span{font-size:.82em}
+
+/* ANC-01: service anchors below sticky header. */
+.editorial-service[id], #parentala { scroll-margin-top: 120px; }
+@media (max-width: 800px) {
+  .editorial-service[id], #parentala { scroll-margin-top: 112px; }
+}
+
+
+/* ANC-03: professional credential anchor below sticky header. */
+#atestat {
+  scroll-margin-top: 120px;
+}
+
+@media (max-width: 800px) {
+  #atestat {
+    scroll-margin-top: 112px;
+  }
+}

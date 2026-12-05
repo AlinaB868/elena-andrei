@@ -146,3 +146,18 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
+
+/* ANC-01: reveal the service targeted by a direct fragment link. */
+document.addEventListener("DOMContentLoaded", () => {
+  const revealService = () => {
+    const id = window.location.hash.slice(1);
+    if (!["individuala", "cuplu-familie", "copii", "parentala"].includes(id)) return;
+    const target = document.getElementById(id);
+    if (!target) return;
+    const service = target.closest("details.editorial-service");
+    if (service) service.open = true;
+    requestAnimationFrame(() => target.scrollIntoView({ block: "start" }));
+  };
+  revealService();
+  window.addEventListener("hashchange", revealService);
+});

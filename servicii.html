@@ -9,42 +9,131 @@
 <meta content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'none'; upgrade-insecure-requests" http-equiv="Content-Security-Policy"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta name="referrer" content="no-referrer" />
-<meta content="Servicii de psihoterapie — psihoterapie individuală pentru adulți, copii și adolescenți, terapie de cuplu și terapie familială." name="description"/>
-<title>Servicii | Cabinet psihologic Elena Andrei</title>
+<meta name="description" content="Psihoterapie individuală, terapie de cuplu și familie, terapie pentru copii și consiliere parentală. Ședințe în cabinetul din București și online."/>
+<title>Servicii de psihoterapie în București | Elena Andrei</title>
+    <meta property="og:title" content="Servicii de psihoterapie în București | Elena Andrei"/>
+    <meta property="og:description" content="Psihoterapie individuală, terapie de cuplu și familie, terapie pentru copii și consiliere parentală. Ședințe în cabinetul din București și online."/>
+    <meta property="og:site_name" content="Elena Andrei"/>
 <link href="style.css" rel="stylesheet"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Cabinet psihologic Elena Andrei",
-  "description": "Cabinet psihologic în București, cu servicii de psihoterapie.",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Strada Hristo Botev nr. 1",
-    "addressLocality": "București",
-    "addressCountry": "RO"
-  },
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Hristo+Botev+1+Bucuresti",
-  "telephone": "+40 730 183 282",
-  "email": "elena.andrei@deschidemlumea.ro",
-  "areaServed": {
-    "@type": "City",
-    "name": "București"
-  },
-  "inLanguage": "ro-RO"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://elena-andrei.ro/#website",
+      "url": "https://elena-andrei.ro/",
+      "name": "Elena Andrei",
+      "inLanguage": "ro-RO",
+      "publisher": {
+        "@id": "https://elena-andrei.ro/#cabinet"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://elena-andrei.ro/servicii.html#webpage",
+      "url": "https://elena-andrei.ro/servicii.html",
+      "name": "Servicii de psihoterapie în București | Elena Andrei",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://elena-andrei.ro/#website"
+      },
+      "about": [
+        {
+          "@id": "https://elena-andrei.ro/servicii.html#individuala"
+        },
+        {
+          "@id": "https://elena-andrei.ro/servicii.html#cuplu-familie"
+        },
+        {
+          "@id": "https://elena-andrei.ro/servicii.html#copii"
+        },
+        {
+          "@id": "https://elena-andrei.ro/servicii.html#parentala"
+        }
+      ],
+      "description": "Psihoterapie individuală, terapie de cuplu și familie, terapie pentru copii și consiliere parentală. Ședințe în cabinetul din București și online."
+    },
+    {
+      "@type": "Service",
+      "@id": "https://elena-andrei.ro/servicii.html#individuala",
+      "name": "Psihoterapie individuală",
+      "serviceType": "Psihoterapie individuală",
+      "provider": {
+        "@id": "https://elena-andrei.ro/#cabinet"
+      },
+      "url": "https://elena-andrei.ro/servicii.html#individuala",
+      "description": "Psihoterapie pentru adulți și adolescenți, adaptată nevoilor emoționale și relaționale, prin abordare sistemică și instrumente DBT."
+    },
+    {
+      "@type": "Service",
+      "@id": "https://elena-andrei.ro/servicii.html#cuplu-familie",
+      "name": "Terapie de cuplu și familie",
+      "serviceType": "Terapie de cuplu și familie",
+      "provider": {
+        "@id": "https://elena-andrei.ro/#cabinet"
+      },
+      "url": "https://elena-andrei.ro/servicii.html#cuplu-familie",
+      "description": "Sprijin pentru cupluri și familii în gestionarea conflictelor, îmbunătățirea comunicării și înțelegerea nevoilor relaționale."
+    },
+    {
+      "@type": "Service",
+      "@id": "https://elena-andrei.ro/servicii.html#copii",
+      "name": "Terapie pentru copii",
+      "serviceType": "Terapie pentru copii",
+      "provider": {
+        "@id": "https://elena-andrei.ro/#cabinet"
+      },
+      "url": "https://elena-andrei.ro/servicii.html#copii",
+      "description": "Sprijin psihoterapeutic adaptat vârstei și nevoilor copiilor neurotipici și neurodivergenți, cu atenție la dezvoltarea emoțională și relațională."
+    },
+    {
+      "@type": "Service",
+      "@id": "https://elena-andrei.ro/servicii.html#parentala",
+      "name": "Consiliere parentală",
+      "serviceType": "Consiliere parentală",
+      "provider": {
+        "@id": "https://elena-andrei.ro/#cabinet"
+      },
+      "url": "https://elena-andrei.ro/servicii.html#parentala",
+      "description": "Sprijin pentru părinți în înțelegerea nevoilor copilului, gestionarea dificultăților emoționale și dezvoltarea unor strategii adaptate familiei."
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://elena-andrei.ro/#cabinet",
+      "name": "Cabinet psihologic Elena Andrei",
+      "legalName": "ANDREI ELENA-CABINET INDIVIDUAL DE PSIHOLOGIE",
+      "url": "https://elena-andrei.ro/",
+      "telephone": "+40730183282",
+      "email": "elena.andrei@deschidemlumea.ro",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bulevardul Hristo Botev nr. 1, sector 3",
+        "addressLocality": "București",
+        "addressCountry": "RO"
+      }
+    }
+  ]
 }
     </script>
+    <meta property="og:image" content="https://elena-andrei.ro/og-elena-andrei.jpg"/>
+    <meta property="og:image:type" content="image/jpeg"/>
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+    <meta property="og:image:alt" content="Portret Elena Andrei și textul Psihoterapeut în București, elena-andrei.ro"/>
+    <link rel="canonical" href="https://elena-andrei.ro/servicii.html"/>
+  <meta property="og:url" content="https://elena-andrei.ro/servicii.html"/>
 </head>
 <body class="services-page">
 <a class="skip-link" href="#main">Sari la conținut</a>
 <header class="site-header">
 <div class="container header-inner">
-<a aria-label="Cabinet psihologic Elena Andrei - Acasă" class="brand" href="index.html">
+<a aria-label="Cabinet psihologic Elena Andrei - Acasă" class="brand" href="./">
 <span class="brand-name">Elena Andrei</span>
 <span class="brand-subtitle">Cabinet de psihoterapie</span>
 </a>
 <nav aria-label="Navigație principală" class="site-navigation" id="site-navigation">
-<a href="index.html">Acasă</a>
+<a href="./">Acasă</a>
 <a class="active" href="servicii.html">Servicii</a>
 <a href="despre_noi.html">Despre mine</a>
 <a href="formare.html">Formare și experiență</a>
@@ -63,7 +152,7 @@
 </header>
 <main id="main">
 
-<section class="section editorial-services" id="servicii-detalii"><div class="container"><div class="editorial-services-intro"><span class="eyebrow">Serviciile mele</span><h1>Sprijin adaptat <em>ritmului tău.</em></h1><p>Psihoterapie individuală, de cuplu și familie. Fiecare proces terapeutic este adaptat nevoilor tale.</p></div><div class="editorial-service-list"><details class="editorial-service"><summary class="editorial-service-trigger"><span aria-hidden="true" class="editorial-service-number">01</span><span class="editorial-service-heading"><span class="editorial-service-title">Psihoterapie individuală</span><span class="editorial-service-subtitle">Adulți și adolescenți</span></span><span class="editorial-service-duration">50 minute</span><span aria-hidden="true" class="editorial-service-icon">+</span></summary><div class="editorial-service-panel"><p class="editorial-service-description">Un spațiu de explorare, claritate și echilibru, indiferent dacă traversezi o perioadă dificilă sau îți dorești o mai bună înțelegere de sine.</p><ul><li><strong>Pentru dezvoltare și echilibru cotidian:</strong> lucrăm împreună pe gestionarea anxietății, a epuizării profesionale (burnout), a blocajelor decizionale, a stimei de sine sau a tranzițiilor majore de viață.</li><li><strong>Perspectivă sistemică:</strong> explorăm tiparele relaționale și contextul tău de viață, eliberând resursele proprii de schimbare, fără judecată.</li><li><strong>Instrumente DBT aplicate:</strong> învățăm tehnici concrete de reglare emoțională, toleranță la stres și comunicare asertivă — utile mai ales când emoțiile sunt intense sau în perioade de criză.</li><li><strong>Adaptare neurodivergentă (Autism / ADHD):</strong> dacă ești o persoană neurodivergentă, adaptăm procesul fără a-ți cere să te „maschezi”.</li></ul><a class="editorial-service-link" href="contact.html">Discutăm despre această opțiune →</a></div></details><details class="editorial-service"><summary class="editorial-service-trigger"><span aria-hidden="true" class="editorial-service-number">02</span><span class="editorial-service-heading"><span class="editorial-service-title">Terapie de cuplu și familie</span><span class="editorial-service-subtitle">Cupluri și familii</span></span><span class="editorial-service-duration">75 minute</span><span aria-hidden="true" class="editorial-service-icon">+</span></summary><div class="editorial-service-panel"><p class="editorial-service-description">Relațiile sănătoase nu înseamnă absența conflictelor, ci capacitatea de a traversa împreună etapele firești de evoluție ale cuplului, cu respect, curiozitate și înțelegere.</p><ul><li><strong>Harta evoluției relației:</strong> în lucrul cu cuplurile utilizez Modelul Dezvoltării, o abordare care privește relația ca pe un organism viu, ce trece prin etape previzibile de creștere. În loc să căutăm „cine are dreptate” sau „cine este vinovat”, identificăm etapa în care relația s-a blocat și construim împreună abilitățile necesare pentru pasul următor.</li><li><strong>Diferențiere și conectare:</strong> învățăm cum să îți păstrezi identitatea, vocea și limitele sănătoase, rămânând în același timp conectat emoțional cu partenerul tău. Folosim inclusiv tehnici DBT pentru reglarea emoțiilor intense în timpul conflictelor.</li><li><strong>Suport pentru cupluri și familii neuro-mixte:</strong> ofer sprijin adaptat și familiilor sau cuplurilor în care unul sau mai mulți membri au ADHD sau Autism. „Traducem” stilurile diferite de comunicare și procesare senzorială, transformând neînțelegerile în colaborare.</li></ul><a class="editorial-service-link" href="contact.html">Discutăm despre această opțiune →</a></div></details><details class="editorial-service"><summary class="editorial-service-trigger"><span aria-hidden="true" class="editorial-service-number">03</span><span class="editorial-service-heading"><span class="editorial-service-title">Terapie pentru copii și consiliere parentală</span><span class="editorial-service-subtitle">Copii și părinți</span><span class="editorial-service-parental-note">Consiliere parentală: durata se stabilește la programare</span></span><span class="editorial-service-duration">50 minute pentru copii</span><span aria-hidden="true" class="editorial-service-icon">+</span></summary><div class="editorial-service-panel"><p class="editorial-service-description">Sprijin blând, adaptat vârstei, pentru dezvoltarea emoțională a copilului și liniștea întregii familii.</p><ul><li><strong>Pentru copii (neurotipici și neurodivergenți):</strong> prin joc, povești terapeutice și suport vizual, îi ajut pe cei mici să își recunoască și să își gestioneze emoțiile, să își crească încrederea în sine și să se adapteze mai ușor la grădiniță sau școală.</li><li><strong>Pentru părinți:</strong> lucrăm împreună în sistemul familiei pentru a construi limite blânde, rutine predictibile și strategii eficiente de gestionare a momentelor tensionate, reducând epuizarea parentală.</li></ul><a class="editorial-service-link" href="contact.html">Discutăm despre această opțiune →</a></div></details></div></div></section>
+<section class="section editorial-services" id="servicii-detalii"><div class="container"><div class="editorial-services-intro"><span class="eyebrow">Serviciile mele</span><h1>Psihoterapie adaptată <em>ritmului tău.</em></h1><p>Psihoterapie individuală, de cuplu și familie. Fiecare proces terapeutic este adaptat nevoilor tale.</p></div><div class="editorial-service-list"><details class="editorial-service" id="individuala"><summary class="editorial-service-trigger"><span aria-hidden="true" class="editorial-service-number">01</span><span class="editorial-service-heading"><span class="editorial-service-title">Psihoterapie individuală</span><span class="editorial-service-subtitle">Adulți și adolescenți</span></span><span class="editorial-service-duration">50 minute</span><span aria-hidden="true" class="editorial-service-icon">+</span></summary><div class="editorial-service-panel"><p class="editorial-service-description">Un spațiu de explorare, claritate și echilibru, indiferent dacă traversezi o perioadă dificilă sau îți dorești o mai bună înțelegere de sine.</p><ul><li><strong>Pentru dezvoltare și echilibru cotidian:</strong> lucrăm împreună pe gestionarea anxietății, a epuizării profesionale (burnout), a blocajelor decizionale, a stimei de sine sau a tranzițiilor majore de viață.</li><li><strong>Abordare sistemică – înțelegerea relațiilor:</strong> Explorăm modul în care relațiile, familia și experiențele de viață influențează felul în care gândești, simți și reacționezi.</li><li><strong>Instrumente DBT – gestionarea emoțiilor intense:</strong> Lucrăm la dezvoltarea unor abilități concrete pentru reglarea emoțiilor, tolerarea stresului și gestionarea dificultăților relaționale.</li><li><strong>Psihoterapie adaptată neurodivergenței (autism / ADHD):</strong> adaptăm procesul terapeutic nevoilor tale, fără a-ți cere să îți ascunzi particularitățile sau să te „maschezi”.</li></ul><a class="editorial-service-link" href="contact.html">Discutăm despre această opțiune →</a></div></details><details class="editorial-service" id="cuplu-familie"><summary class="editorial-service-trigger"><span aria-hidden="true" class="editorial-service-number">02</span><span class="editorial-service-heading"><span class="editorial-service-title">Terapie de cuplu și familie</span><span class="editorial-service-subtitle">Cupluri și familii</span></span><span class="editorial-service-duration">75 minute</span><span aria-hidden="true" class="editorial-service-icon">+</span></summary><div class="editorial-service-panel"><p class="editorial-service-description">Relațiile sănătoase nu înseamnă absența conflictelor, ci capacitatea de a traversa împreună etapele firești de evoluție ale cuplului, cu respect, curiozitate și înțelegere.</p><ul><li><strong>Harta evoluției relației:</strong> în lucrul cu cuplurile utilizez Modelul Dezvoltării, o abordare care explorează schimbările și etapele prin care poate trece o relație. În loc să căutăm „cine are dreptate” sau „cine este vinovat”, explorăm dificultățile întâmpinate și construim împreună abilitățile necesare pentru pasul următor.</li><li><strong>Diferențiere și conectare:</strong> învățăm cum să îți păstrezi identitatea, vocea și limitele sănătoase, rămânând în același timp conectat emoțional cu partenerul tău. Folosim inclusiv tehnici DBT pentru reglarea emoțiilor intense în timpul conflictelor.</li><li><strong>Sprijin pentru cupluri și familii neuro-mixte:</strong> ofer sprijin adaptat și familiilor sau cuplurilor în care unul sau mai mulți membri au ADHD sau autism. Explorăm împreună diferențele de comunicare și procesare senzorială, pentru a înțelege mai bine nevoile fiecăruia și a găsi modalități de colaborare.</li></ul><a class="editorial-service-link" href="contact.html">Discutăm despre această opțiune →</a></div></details><details class="editorial-service" id="copii"><summary class="editorial-service-trigger"><span aria-hidden="true" class="editorial-service-number">03</span><span class="editorial-service-heading"><span class="editorial-service-title">Terapie pentru copii și consiliere parentală</span><span class="editorial-service-subtitle">Copii și părinți</span><span class="editorial-service-parental-note">Consiliere parentală: durata se stabilește la programare</span></span><span class="editorial-service-duration">50 minute pentru copii</span><span aria-hidden="true" class="editorial-service-icon">+</span></summary><div class="editorial-service-panel"><p class="editorial-service-description">Sprijin blând, adaptat vârstei, pentru dezvoltarea emoțională a copilului și liniștea întregii familii.</p><ul><li><strong>Pentru copii (neurotipici și neurodivergenți):</strong> prin joc, povești terapeutice și suport vizual, îi ajut pe cei mici să își recunoască și să își gestioneze emoțiile, să își crească încrederea în sine și să se adapteze mai ușor la grădiniță sau școală.</li><li id="parentala"><strong>Pentru părinți:</strong> lucrăm împreună în sistemul familiei pentru a construi limite blânde, rutine predictibile și strategii de gestionare a momentelor tensionate, adaptate nevoilor familiei. Acordăm atenție și dificultăților emoționale ale părinților, inclusiv stresului și epuizării parentale.</li></ul><a class="editorial-service-link" href="contact.html">Discutăm despre această opțiune →</a></div></details></div></div></section>
 <section class="section editorial-contexts">
 <div class="container">
 <div class="section-heading">
@@ -144,9 +233,7 @@
 <span class="eyebrow">Copii neurodivergenți</span>
 <h2>Sprijin pentru copil și familie</h2>
 <p>
-              Am experiență în lucrul cu copii neurodivergenți și cu familiile
-              lor, în special în situații care implică ADHD, autism, dificultăți
-              de adaptare socială și dificultăți de reglare emoțională.
+              Ofer sprijin adaptat copiilor neurodivergenți și familiilor acestora, cu atenție la nevoile emoționale, relaționale și de adaptare.
             </p>
 <p>
               Îmi propun să ofer nu doar sprijin copilului, ci și susținere
@@ -169,7 +256,7 @@
 <li class="start-step"><span aria-hidden="true" class="start-step-number">02</span><h3>Prima discuție</h3><p>Explorăm motivul pentru care cauți sprijin și întrebările pe care le ai.</p></li>
 <li class="start-step"><span aria-hidden="true" class="start-step-number">03</span><h3>Stabilim pașii următori</h3><p>Discutăm obiectivele și modalitatea de lucru potrivită situației tale.</p></li>
 </ol>
-<p>Programările pentru minori se fac exclusiv de către un părinte sau reprezentant legal. Pentru semnarea contractului și începerea terapiei, solicit acordul ambilor părinți atunci când autoritatea părintească este exercitată în comun.</p>
+<p>Programările pentru minori se fac de către un părinte sau reprezentant legal. Pentru începerea psihoterapiei este necesar acordul ambilor părinți atunci când aceștia exercită în comun autoritatea părintească, cu respectarea excepțiilor prevăzute de lege și de normele profesionale aplicabile.</p>
 <p class="start-steps-link"><a href="contact.html">Contactează-mă <span aria-hidden="true">→</span></a></p>
 </div>
 </section>
@@ -179,13 +266,13 @@
 <span class="faq-kicker">ÎNAINTE DE PRIMA ÎNTÂLNIRE</span>
 <h2 id="faq-heading">Întrebări firești,<br/>răspunsuri cu grijă.</h2>
 <p>Câteva repere care te pot ajuta să faci primul pas în ritmul tău.</p>
-<div class="faq-location"><span aria-hidden="true">⌖</span><span>București · Hristo Botev nr. 1<br/>Sector 2, București</span></div>
+<div class="faq-location"><span aria-hidden="true">⌖</span><span>București · Hristo Botev nr. 1<br/>Sector 3, București</span></div>
 </div>
 <div class="faq-list">
-<details class="faq-item"><summary>Cum știi că psihoterapia este potrivită pentru tine?</summary><div class="faq-answer"><p>Psihoterapia este potrivită pentru tine dacă vrei să îți înțelegi mai bine emoțiile, să depășești momente dificile sau să schimbi felul în care te raportezi la tine și la cei din jur. Nu ai nevoie de o criză majoră pentru a începe – este un spațiu sigur atât pentru echilibrare emoțională, cât și pentru autocunoaștere.</p><p>Prin formarea mea în psihoterapie sistemică și terapie dialectic-comportamentală (DBT), adaptăm procesul atât la lumea ta interioară, cât și la relațiile tale, fie la cabinet, fie online:</p><ul><li><strong>Individual:</strong> Dacă te confrunți cu emoții intense, anxietate, epuizare sau impulsivitate și ai nevoie atât de înțelegere profundă, cât și de tehnici practice de reglare emoțională.</li><li><strong>În cuplu:</strong> Dacă apar conflicte repetitive, distanțare sau dificultăți de comunicare și vreți să schimbați tiparele dintre voi prin abilități concrete de gestionare a tensiunilor.</li><li><strong>În familie:</strong> Dacă tensiunile dintre generații sau schimbările majore vă afectează armonia și căutați soluții aplicabile zi de zi.</li></ul><p>Primele 2–3 ședințe sunt un bun reper: observă dacă te simți ascultat(ă) fără judecată și dacă abordarea răspunde nevoilor voastre.</p></div></details>
+<details class="faq-item"><summary>Cum știi că psihoterapia este potrivită pentru tine?</summary><div class="faq-answer"><p>Psihoterapia poate fi potrivită pentru tine dacă vrei să îți înțelegi mai bine emoțiile, să depășești momente dificile sau să schimbi felul în care te raportezi la tine și la cei din jur. Nu ai nevoie de o criză majoră pentru a începe – este un spațiu sigur atât pentru echilibrare emoțională, cât și pentru autocunoaștere.</p><p>Prin abordarea sistemică și integrarea unor instrumente din terapia dialectic-comportamentală (DBT), adaptăm procesul atât la lumea ta interioară, cât și la relațiile tale, fie la cabinet, fie online:</p><ul><li><strong>Individual:</strong> Dacă te confrunți cu emoții intense, anxietate, epuizare sau impulsivitate și ai nevoie atât de înțelegere profundă, cât și de tehnici practice de reglare emoțională.</li><li><strong>În cuplu:</strong> Dacă apar conflicte repetitive, distanțare sau dificultăți de comunicare și vreți să schimbați tiparele dintre voi prin abilități concrete de gestionare a tensiunilor.</li><li><strong>În familie:</strong> Dacă tensiunile dintre generații sau schimbările majore vă afectează armonia și căutați soluții aplicabile zi de zi.</li></ul><p>Primele 2–3 ședințe sunt un bun reper: observă dacă te simți ascultat(ă) fără judecată și dacă abordarea răspunde nevoilor voastre.</p></div></details>
 <details class="faq-item"><summary>Ce se întâmplă la prima ședință?</summary><div class="faq-answer"><p>Prima ședință este o întâlnire de cunoaștere și evaluare, într-un cadru sigur, confidențial și lipsit de judecată. Fie că ne vedem la cabinet sau online, scopul ei este să înțelegem contextul în care te afli și să vedem dacă rezonăm ca echipă terapeutică.</p><p>Iată cum decurge, pe scurt:</p><ul><li><strong>Explorarea situației:</strong> Discutăm despre motivele care te-au adus în terapie, istoricul tău relevant și felul în care aceste dificultăți îți influențează starea emoțională sau relațiile (în cazul ședințelor de cuplu sau familie, ascult perspectiva fiecăruia).</li><li><strong>Stabilirea obiectivelor:</strong> Clarificăm ce îți dorești să obții din acest proces și cum poți recunoaște schimbarea.</li><li><strong>Planul de lucru:</strong> Îți explic cum putem îmbina înțelegerea relațională (psihoterapia sistemică) cu instrumentele practice de reglare emoțională și comunicare (terapia dialectic-comportamentală – DBT) pentru situația ta.</li><li><strong>Cadrul terapeutic:</strong> Stabilim detaliile administrative (frecvența ședințelor, regulile de confidențialitate, reprogramările) și răspund la orice întrebări sau nelămuriri ai.</li></ul><p>Nu trebuie să te pregătești în vreun fel special pentru această întâlnire – este suficient să vii așa cum ești, cu disponibilitatea de a povesti în ritmul tău.</p></div></details>
-<details class="faq-item"><summary>Cât durează un proces de psihoterapie?</summary><div class="faq-answer"><p>Durata unui proces de psihoterapie nu este fixă, ci se adaptează obiectivelor, ritmului și nevoilor tale – fie că lucrezi individual, în cuplu sau în familie, la cabinet ori online.</p><p>De regulă, ritmul de lucru este săptămânal la început (sau o dată la două săptămâni, în funcție de situație), iar parcursul poate fi:</p><ul><li><strong>Pe termen scurt (câteva luni – 8–16 ședințe):</strong> Potrivit dacă ai un obiectiv punctual, vrei să depășești o situație specifică de criză sau să înveți abilități concrete de reglare emoțională și comunicare (prin tehnici din terapia dialectic-comportamentală – DBT).</li><li><strong>Pe termen mediu și lung (6 luni – 1 an sau mai mult):</strong> Recomandat atunci când îți dorești schimbări profunde, vrei să lucrezi asupra unor tipare relaționale vechi (psihoterapie sistemică) sau să consolidezi echilibrul emoțional pe termen lung.</li></ul><p>Evaluăm periodic progresul împreună, iar decizia de a continua, de a rări ședințele sau de a încheia procesul îți aparține întotdeauna, într-un mod asumat și pregătit împreună.</p></div></details>
-<details class="faq-item"><summary>Sunt confidențiale discuțiile?</summary><div class="faq-answer"><p>Da. Confidențialitatea este fundamentul relației terapeutice și este respectată în conformitate cu normele deontologice ale Colegiului Psihologilor din România și legislația în vigoare.</p><p>Acest angajament se aplică indiferent dacă ne vedem la cabinet sau online:</p><ul><li><strong>În terapia individuală:</strong> Informațiile pe care le împărtășești sunt confidențiale. Nu divulg faptul că vii la terapie sau conținutul discuțiilor fără acordul tău scris, cu excepția situațiilor permise sau impuse de lege și normele profesionale.</li><li><strong>În terapia de cuplu sau familie:</strong> Cadrul de confidențialitate este comun, însă dacă avem și întâlniri individuale în cadrul aceluiași proces, stabilim de la început reguli clare despre cum gestionăm informațiile, astfel încât spațiul să rămână sigur și echitabil pentru toți participanții.</li><li><strong>Ședințele online:</strong> Folosesc Zoom. Îți recomand să te conectezi dintr-un loc liniștit, unde nu poți fi auzit(ă) de alte persoane.</li></ul><p><strong>Limitele confidențialității:</strong> Există situații excepționale în care divulgarea limitată a unor informații poate fi necesară sau obligatorie, în condițiile prevăzute de lege, inclusiv în situații de risc grav pentru viața sau integritatea unei persoane. Limitele confidențialității sunt explicate la începutul procesului terapeutic.</p></div></details>
+<details class="faq-item"><summary>Cât durează un proces de psihoterapie?</summary><div class="faq-answer"><p>Durata unui proces de psihoterapie nu este fixă, ci se adaptează obiectivelor, ritmului și nevoilor tale – fie că lucrezi individual, în cuplu sau în familie, la cabinet ori online.</p><p>De regulă, ritmul de lucru este săptămânal la început (sau o dată la două săptămâni, în funcție de situație), iar parcursul poate fi:</p><ul><li><strong>Pe termen scurt:</strong> putem lucra asupra unui obiectiv punctual, a unei perioade dificile sau pentru dezvoltarea unor abilități concrete de reglare emoțională și comunicare, inclusiv prin instrumente DBT.</li><li><strong>Pe termen mediu și lung:</strong> putem explora tipare emoționale și relaționale formate în timp, aprofundând înțelegerea de sine și consolidând schimbările pe parcursul terapiei.</li></ul><p>Evaluăm periodic progresul împreună și discutăm ritmul de lucru. Ai dreptul să decizi dacă dorești să continui sau să închei participarea la procesul terapeutic, iar atunci când este posibil, pregătim împreună încheierea terapiei.</p></div></details>
+<details class="faq-item"><summary>Sunt confidențiale discuțiile?</summary><div class="faq-answer"><p>Da. Confidențialitatea este fundamentul relației terapeutice și este respectată în conformitate cu normele deontologice ale Colegiului Psihologilor din România și legislația în vigoare.</p><p>Acest angajament se aplică indiferent dacă ne vedem la cabinet sau online:</p><ul><li><strong>În terapia individuală:</strong> Informațiile pe care le împărtășești sunt confidențiale. Nu divulg faptul că vii la terapie sau conținutul discuțiilor fără acordul tău scris, cu excepția situațiilor permise sau impuse de lege și normele profesionale.</li><li><strong>În terapia de cuplu sau familie:</strong> Cadrul de confidențialitate este comun, însă dacă avem și întâlniri individuale în cadrul aceluiași proces, stabilim de la început reguli clare despre cum gestionăm informațiile, astfel încât spațiul să rămână sigur și echitabil pentru toți participanții.</li><li><strong>Ședințele online:</strong> Folosesc Zoom. Îți recomand să te conectezi dintr-un loc liniștit, unde nu poți fi auzit(ă) de alte persoane.</li></ul><p><strong>Limitele confidențialității:</strong> Există situații excepționale în care divulgarea limitată a unor informații poate fi necesară sau obligatorie, în condițiile prevăzute de lege, inclusiv în situații de risc grav pentru viața sau integritatea unei persoane. Informarea privind limitele confidențialității face parte din procesul de obținere a consimțământului informat, înainte de începerea psihoterapiei, cu respectarea excepțiilor legale și profesionale aplicabile.</p></div></details>
 </div>
 </div>
 </section>
@@ -203,7 +290,7 @@
 <footer class="site-footer">
       <div class="container footer-inner">
         <div>
-          <a href="index.html" class="footer-brand"> Elena Andrei </a>
+          <a href="./" class="footer-brand"> Elena Andrei </a>
 
           <p>ANDREI ELENA-CABINET INDIVIDUAL DE PSIHOLOGIE<br />CIF: 35391076</p>
         </div>
@@ -215,7 +302,7 @@
             elena.andrei@deschidemlumea.ro
           </a>
 
-          <span> Str. Hristo Botev nr. 1, sector 2, București </span>
+          <span> Bd. Hristo Botev nr. 1, sector 3, București </span>
         </div>
 
         <div class="footer-bottom">
